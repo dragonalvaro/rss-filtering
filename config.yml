@@ -1,0 +1,15 @@
+feeds:
+  - id: vandal
+    url: https://vandal.elespanol.com/xml.cgi
+    include: ["rpg", "final fantasy", "zelda"]  # Solo pasa si tiene alguna de estas
+    exclude: ["fortnite", "rumor"]              # Pero si tiene estas, se borra aunque cumpla lo de arriba
+
+  - id: 3djuegos
+    url: https://www.3djuegos.com/un-rss-ficticio
+    include: []   # Lista vacía = INCLUIR TODO
+    exclude: ["publicidad"] 
+
+  - id: noticias-generales
+    url: https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada
+    include: []
+    exclude: []   # Pasa todo limpio sin filtros

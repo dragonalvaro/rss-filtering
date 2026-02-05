@@ -1,0 +1,7 @@
+services:
+  mi-proxy:
+    build: ./rss-proxy
+    container_name: rss-proxy
+    restart: unless-stopped
+    volumes:
+      - ./config.yml:/app/config/config.yml
